@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>झाडाची माहिती</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans Devanagari", sans-serif;
+      color: #1b5e20;
+      line-height: 1.75;
+      background: #ffffff;
+    }
+
+    /* ===== HEADER ===== */
+    header{
+  background:linear-gradient(to right,#0d0d0d,#b30000);
+  color:#fff;
+  padding:28px 40px;
+}
+
+.header-container{
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  align-items:center;
+  gap:30px;
+}
+
+.logo{text-align:center;}
+.logo img{height:110px;}
+
+.udise{
+  margin-top:6px;
+  font-size:15px;
+  font-weight:600;
+}
+
+.header-text{text-align:center;}
+.header-text h1{
+  font-size:32px;
+  margin:0;
+  font-weight:700;
+}
+.header-text p{
+  font-size:17px;
+  margin-top:6px;
+}
+
+.email{
+  text-align:right;
+  font-size:16px;
+}
+
+@media(max-width:768px){
+  .header-container{grid-template-columns:1fr;text-align:center;}
+  .email{text-align:center;}
+}
+
+
+    /* ===== BACKGROUND ===== */
+    .main-wrapper {
+      background:
+        linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url("bg1.png");
+      background-size: cover;
+      background-position: center;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 35px 22px;
+    }
+
+    /* ===== TREE TITLE ===== */
+    .tree-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .tree-title h1 {
+      font-size: 44px;
+      color: #1b5e20;
+    }
+
+    .tree-title p {
+      font-size: 17px;
+      color: #33691e;
+    }
+
+    /* ===== TREE IMAGE ===== */
+    .tree-image {
+      width: 360px;
+      height: 300px;
+      margin: 28px auto;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #e8f5e9, #c8e6c9);
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease;
+    }
+
+    .tree-image:hover {
+      transform: scale(1.05);
+    }
+
+    .tree-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      background: linear-gradient(to bottom right, #ffffff, #f1fff3);
+      padding: 32px;
+      margin-bottom: 38px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    section h2 {
+      border-bottom: 3px solid #81c784;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      font-size: 28px;
+      color: #1b5e20;
+    }
+
+    /* ===== CARDS (ENHANCED EFFECTS) ===== */
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: linear-gradient(to bottom right, #ffffff, #e8f5e9);
+      padding: 22px;
+      border-radius: 14px;
+      border-left: 6px solid #2e7d32;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+      transition: all 0.35s ease;
+      position: relative;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      box-shadow: 0 0 0 rgba(46,125,50,0.4);
+      transition: box-shadow 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+    }
+
+    .card:hover::after {
+      box-shadow: 0 0 18px rgba(76,175,80,0.6);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #1b5e20;
+    }
+
+    .card p {
+      font-size: 15.5px;
+      color: #2e7d32;
+    }
+
+    /* ===== FOOTER (BRIGHT GREEN) ===== */
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: linear-gradient(to right, #2e7d32, #66bb6a);
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+      box-shadow: inset 0 4px 10px rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo">
+  <img src="pm logo.png" alt="PM SHRI Logo">
+  <div class="udise">UDISE : 27150107301</div>
+</div>
+
+    <div class="header-text">
+      <h1>पीएम श्री जिल्हा परिषद हायस्कूल, विष्णुपूरी नांदेड</h1>
+     
+    </div>
+
+    <div class="email">
+      E-mail ID<br>
+      <strong>zphsvishnupuri@gmail.com</strong>
+    </div>
+  </div>
+</header>
+
+<div class="main-wrapper">
+<main>
+
+  <div class="tree-title">
+    <h1>🌳 बकाण झाड</h1>
+    <p>
+      English Name : Chinaberry Tree<br>
+      <i>Scientific Name : Melia azedarach</i>
+    </p>
+
+    <div class="tree-image">
+      <img src="chinaberry.jpeg" alt="झाड">
+    </div>
+  </div>
+
+ <section>
+  <h2>संक्षिप्त परिचय</h2>
+  <p>
+    बकाण झाड हे एक मध्यम आकाराचे, पानझडी प्रकारचे झाड आहे. या झाडाला इंग्रजीमध्ये Chinaberry Tree असे म्हणतात.
+    याचे शास्त्रीय नाव Melia azedarach आहे. हे झाड Meliaceae या कुलातील आहे.
+    बकाण झाडाचे मूळ स्थान दक्षिण आशिया आणि ऑस्ट्रेलिया मानले जाते.
+    भारतात हे झाड सर्वत्र आढळते. ग्रामीण तसेच शहरी भागात हे झाड मोठ्या प्रमाणावर लावले जाते.
+    बकाण झाड साधारणपणे १० ते १५ मीटर उंच वाढते.
+    या झाडाचा खोड सरळ आणि मध्यम जाडीचा असतो.
+    सालीचा रंग करड्या तपकिरी रंगाचा असतो.
+    या झाडाची पाने संयुक्त प्रकारची, हिरव्या रंगाची आणि आकर्षक असतात.
+    पाने झाडाला घनदाट छाया देतात.
+    उन्हाळ्यात या झाडाला लहान, सुंदर आणि सुगंधी फुले येतात.
+    फुले प्रामुख्याने फिकट जांभळ्या किंवा पांढऱ्या रंगाची असतात.
+    फुले घोसाने उमलतात आणि वातावरणात सौम्य सुगंध पसरवतात.
+    परागीभवनासाठी मधमाशा आणि कीटक या फुलांकडे आकर्षित होतात.
+    फुलांनंतर या झाडाला गोलाकार फळे लागतात.
+    फळांचा रंग सुरुवातीला हिरवा आणि नंतर पिवळसर होतो.
+    या फळांमध्ये कठीण बी असते.
+    बकाण झाड उष्ण आणि समशीतोष्ण हवामानात चांगले वाढते.
+    हे झाड कोरड्या हवामानातही तग धरू शकते.
+    कमी पाण्यातही हे झाड चांगले वाढते.
+    त्यामुळे दुष्काळी भागातही हे झाड उपयुक्त ठरते.
+    बकाण झाडाची वाढ जलद होते.
+    रस्त्यांच्या कडेला सावलीसाठी हे झाड लावले जाते.
+    या झाडामुळे वातावरणात हिरवळ वाढते.
+    बकाण झाड माती धूप रोखण्यास मदत करते.
+    याची पाने जमिनीतील ओलावा टिकवून ठेवतात.
+    या झाडाचा वापर पारंपरिक औषधांमध्ये केला जातो.
+    मात्र याची फळे विषारी असल्यामुळे काळजीपूर्वक वापर आवश्यक असतो.
+    बकाण झाड लाकडासाठीही उपयोगात आणले जाते.
+    लाकूड हलके आणि टिकाऊ असते.
+    काही भागात या झाडाचा उपयोग कीटकनाशक म्हणूनही केला जातो.
+    एकंदरीत बकाण झाड हे पर्यावरणपूरक, उपयुक्त आणि बहुगुणी असे झाड आहे.
+  </p>
+</section>
+
+<section>
+  <h2>महत्त्व व उपयोग</h2>
+  <div class="card-container">
+
+    <div class="card">
+      <h3>🌿 वैशिष्ट्ये</h3>
+      <p>
+        बकाण झाड जलद वाढणारे आणि पानझडी प्रकारचे आहे.
+        याची पाने संयुक्त आणि आकर्षक असतात.
+        फुले सुगंधी असून फळे गोलाकार असतात.
+        हे झाड कमी देखभालीतही चांगले वाढते.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🌱 पर्यावरणीय महत्त्व</h3>
+      <p>
+        हे झाड हवा शुद्ध करण्यास मदत करते.
+        माती धूप रोखते आणि जमिनीची सुपीकता वाढवते.
+        परागीभवन करणाऱ्या कीटकांसाठी उपयुक्त ठरते.
+        शहरी भागात हिरवळ वाढवण्यास मदत करते.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🛕 धार्मिक महत्त्व</h3>
+      <p>
+        काही भागांत बकाण झाड पवित्र मानले जाते.
+        पारंपरिक समारंभांमध्ये याच्या पानांचा उपयोग केला जातो.
+        लोककथांमध्ये या झाडाचा उल्लेख आढळतो.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💊 औषधी उपयोग</h3>
+      <p>
+        आयुर्वेदात बकाण झाडाचा वापर जंतनाशक म्हणून केला जातो.
+        याची पाने आणि साले त्वचारोगांवर वापरली जातात.
+        मात्र औषधी वापर तज्ज्ञांच्या सल्ल्यानेच करावा.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🏡 सामाजिक महत्त्व</h3>
+      <p>
+        रस्त्यांच्या कडेला सावलीसाठी हे झाड लावले जाते.
+        सार्वजनिक उद्याने आणि शाळांच्या परिसरात हे झाड आढळते.
+        यामुळे परिसर अधिक हिरवागार आणि सुंदर दिसतो.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+</main>
+</div>
+
+<footer>
+  © 2025–26 | झाडांची माहिती | PM SHRI ZP High School, Vishnupuri, Nanded
+</footer>
+
+</body>
+</html>
